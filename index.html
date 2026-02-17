@@ -1,51 +1,208 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Porfolio for Daniel Ossa</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Daniel Ossa | Portfolio</title>
+  <meta name="description" content="Business Analytics & Information Systems student portfolio: projects, skills, and contact." />
+
+  <link rel="stylesheet" href="./style.css" />
 </head>
+
 <body>
-    <header>
-        <h1>Daniel Ossa</h1>
-        <main>
-            <section class="intro">
-                <img src="images/daniel_ossa.jpg"class="profile-pic">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-            </section>
-        </main>
-        <p>Student at University of South Florida | Buisness analytics & information sytems</p>
-        <br> Career goals center on completing the final year at the University of South Florida
-         with a strong academic and professional focus, making the most of the opportunities and 
-         resources available. Aiming to secure an internship this year while contributing to meaningful 
-         projects that demonstrate both analytical and technical skills. By the end of the semester, the
-        objective is to expand proficiency in additional programming languages, strengthening technical
-        capabilities and adaptability. <br>
-    </p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="avatar" aria-hidden="true"></div>
+        <div>
+          <h1 class="title">Daniel Ossa</h1>
+          <p class="subtitle">University of South Florida • Business Analytics & Information Systems</p>
+        </div>
+      </div>
 
-    </header>
-    <main>
-        <section>
-            <h2>Contact</h2>
-            <ul class="contact-info">
-                <li>Email: <a href="mailto:dossa@usf.edu">dossa@usf.edu</a></li>
-                <li>GitHub: <a href="https://github.com/itsdanny1416" target="_blank">github/itsdanny1416</a></li>
-                <li>LinkedIn <a href="https://linkedin.com/in/danielossa" target="_blank">linkedin.com/in/danielossa</a></li>
-        </ul>
-        </section>
+      <nav class="nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <button class="btn ghost" id="themeToggle" type="button" aria-label="Toggle theme">☾</button>
+      </nav>
+    </div>
+  </header>
 
-        <section>
-            <h2>Skills</h2> 
-            <ul>  PostgreSQL |R| Power BI | Tableau | Excel | English | Spanish</ul> 
-            
-    
+  <main id="main" class="container">
+    <section class="hero" aria-label="Intro">
+      <div class="hero-card">
+        <p class="eyebrow">Actively seeking internships</p>
+        <h2 class="hero-title">I build analytics solutions and clean dashboards that help people make decisions.</h2>
+        <p class="hero-text">
+          Replace this paragraph with your strongest 2–3 sentence summary from your resume (what you do, what tools you use, what you want next).
+        </p>
 
+        <div class="hero-actions">
+          <!-- 1) Put your resume PDF in /assets and update the filename -->
+          <a class="btn primary" href="./assets/Daniel_Ossa_Resume.pdf" target="_blank" rel="noreferrer">Download Resume</a>
+          <a class="btn" href="#projects">View Projects</a>
+        </div>
+      </div>
 
-    </main>
-    <footer>
-        <p>&copy; 2025 Daniel Ossa | University of South Florida</p>
-      </footer>
-    
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-num">3+</div>
+          <div class="stat-label">Tools used</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2+</div>
+          <div class="stat-label">Projects shipped</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">Bilingual</div>
+          <div class="stat-label">English / Spanish</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-head">
+        <h2>About</h2>
+        <p>Who you are + what you’re aiming for.</p>
+      </div>
+
+      <div class="grid two">
+        <article class="card">
+          <h3>Career focus</h3>
+          <p>
+            Paste your most impressive “story” here: what you study, what you’ve built, and what role you want.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Highlights</h3>
+          <ul class="list">
+            <li>✅ Add 3–5 resume bullets (quantified if possible)</li>
+            <li>✅ Example: “Built a Power BI dashboard tracking KPIs…”</li>
+            <li>✅ Example: “Wrote SQL queries to clean + join datasets…”</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <p>Best 2–4 projects only. Each should answer: problem → approach → result.</p>
+      </div>
+
+      <div class="grid three">
+        <article class="card project">
+          <h3>Pricing Assistant</h3>
+          <p class="muted">JavaScript • (add 1 line what it does)</p>
+          <p>2–3 lines describing the project impact and what you built.</p>
+          <div class="card-actions">
+            <a class="btn small" href="https://github.com/itsdanny1416/pricing-assistant" target="_blank" rel="noreferrer">Code</a>
+            <a class="btn small ghost" href="#" target="_blank" rel="noreferrer">Live Demo</a>
+          </div>
+        </article>
+
+        <article class="card project">
+          <h3>Inventory Assistant</h3>
+          <p class="muted">JavaScript • (add 1 line what it does)</p>
+          <p>2–3 lines describing the project impact and what you built.</p>
+          <div class="card-actions">
+            <a class="btn small" href="https://github.com/itsdanny1416/inventory_assistant.js" target="_blank" rel="noreferrer">Code</a>
+            <a class="btn small ghost" href="#" target="_blank" rel="noreferrer">Live Demo</a>
+          </div>
+        </article>
+
+        <article class="card project">
+          <h3>Power BI Dashboard</h3>
+          <p class="muted">Power BI • SQL • Excel</p>
+          <p>Add a screenshot later + describe KPIs, dataset, and insights.</p>
+          <div class="card-actions">
+            <a class="btn small" href="#" target="_blank" rel="noreferrer">Case Study</a>
+            <a class="btn small ghost" href="#" target="_blank" rel="noreferrer">Screenshot</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-head">
+        <h2>Skills</h2>
+        <p>Grouped looks more professional than one long line.</p>
+      </div>
+
+      <div class="grid two">
+        <article class="card">
+          <h3>Data / BI</h3>
+          <div class="chips">
+            <span class="chip">PostgreSQL</span>
+            <span class="chip">Power BI</span>
+            <span class="chip">Tableau</span>
+            <span class="chip">Excel</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Programming</h3>
+          <div class="chips">
+            <span class="chip">Python</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">R</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="section-head">
+        <h2>Contact</h2>
+        <p>Make it easy for recruiters to reach you.</p>
+      </div>
+
+      <div class="grid two">
+        <article class="card">
+          <h3>Links</h3>
+          <ul class="list">
+            <li><a href="mailto:dossa@usf.edu">dossa@usf.edu</a></li>
+            <li><a href="https://github.com/itsdanny1416" target="_blank" rel="noreferrer">GitHub</a></li>
+            <li><a href="https://linkedin.com/in/danielossa" target="_blank" rel="noreferrer">LinkedIn</a></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Quick message</h3>
+          <!-- This form will work once you add the Python API option below, OR use a form service -->
+          <form id="contactForm">
+            <label>
+              Name
+              <input name="name" required />
+            </label>
+            <label>
+              Email
+              <input name="email" type="email" required />
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="4" required></textarea>
+            </label>
+            <button class="btn primary" type="submit">Send</button>
+            <p class="muted" id="formStatus" aria-live="polite"></p>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Daniel Ossa</span>
+      <span class="muted">Built with HTML/CSS</span>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
 </body>
 </html>
